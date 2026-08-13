@@ -13,4 +13,9 @@ public class RestAPIController {
         return "Hello " + restAPI.getFirstName() + " " + restAPI.getLastName() + " from BridgeLabz";
     }
 
+    @PutMapping("/hello/put/{firstName}")
+    public String updateMessageToRestAPI(@PathVariable String firstName, @RequestParam String lastName){
+        return "Hello " + firstName + " " + lastName + " from BridgeLabz";
+    }
+
 }
