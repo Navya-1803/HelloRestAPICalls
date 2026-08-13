@@ -1,4 +1,7 @@
 package com.example.hellorestapicalls.repository;
 
-public interface RestAPIRepository {
+import com.example.hellorestapicalls.entity.RestAPI;
+import org.springframework.data.jpa.repository.JpaRepository;
+
+public interface RestAPIRepository{
 }
